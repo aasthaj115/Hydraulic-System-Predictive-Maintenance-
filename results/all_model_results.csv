@@ -1,0 +1,17 @@
+target,model,cv_f1,accuracy,precision,recall,f1,roc_auc
+cooler_fault,Logistic Regression,1.0,0.9977,1.0,0.9966,0.9983,0.9966
+cooler_fault,Decision Tree,0.9996,0.9977,1.0,0.9966,0.9983,0.9983
+cooler_fault,Random Forest,0.9991,0.9977,1.0,0.9966,0.9983,1.0
+cooler_fault,Gradient Boosting,1.0,0.9977,1.0,0.9966,0.9983,1.0
+valve_fault,Logistic Regression,0.9249,0.9274,0.9381,0.912,0.9249,0.9842
+valve_fault,Decision Tree,0.9504,0.941,0.9612,0.9167,0.9384,0.9765
+valve_fault,Random Forest,0.9903,0.9932,0.9863,1.0,0.9931,0.9997
+valve_fault,Gradient Boosting,0.9937,0.9932,0.9863,1.0,0.9931,0.9991
+pump_fault,Logistic Regression,0.9994,1.0,1.0,1.0,1.0,1.0
+pump_fault,Decision Tree,0.9981,1.0,1.0,1.0,1.0,1.0
+pump_fault,Random Forest,0.9994,1.0,1.0,1.0,1.0,1.0
+pump_fault,Gradient Boosting,0.9968,1.0,1.0,1.0,1.0,1.0
+accumulator_fault,Logistic Regression,0.9591,0.9433,0.9512,0.972,0.9615,0.983
+accumulator_fault,Decision Tree,0.9613,0.9592,0.955,0.9907,0.9725,0.9391
+accumulator_fault,Random Forest,0.9957,0.9955,0.9938,1.0,0.9969,0.9996
+accumulator_fault,Gradient Boosting,0.9969,0.9977,1.0,0.9969,0.9984,1.0

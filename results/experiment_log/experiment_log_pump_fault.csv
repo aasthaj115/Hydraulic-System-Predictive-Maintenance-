@@ -1,0 +1,5 @@
+target,model,cv_f1,accuracy,precision,recall,f1,roc_auc
+pump_fault,Logistic Regression,0.9994,1.0,1.0,1.0,1.0,1.0
+pump_fault,Decision Tree,0.9981,1.0,1.0,1.0,1.0,1.0
+pump_fault,Random Forest,0.9994,1.0,1.0,1.0,1.0,1.0
+pump_fault,Gradient Boosting,0.9968,1.0,1.0,1.0,1.0,1.0

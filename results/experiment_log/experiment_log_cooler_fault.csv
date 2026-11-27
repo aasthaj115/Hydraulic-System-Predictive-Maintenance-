@@ -1,0 +1,5 @@
+target,model,cv_f1,accuracy,precision,recall,f1,roc_auc
+cooler_fault,Logistic Regression,1.0,0.9977,1.0,0.9966,0.9983,0.9966
+cooler_fault,Decision Tree,0.9996,0.9977,1.0,0.9966,0.9983,0.9983
+cooler_fault,Random Forest,0.9991,0.9977,1.0,0.9966,0.9983,1.0
+cooler_fault,Gradient Boosting,1.0,0.9977,1.0,0.9966,0.9983,1.0

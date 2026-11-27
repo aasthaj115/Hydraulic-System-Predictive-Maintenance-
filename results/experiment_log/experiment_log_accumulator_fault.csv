@@ -1,0 +1,5 @@
+target,model,cv_f1,accuracy,precision,recall,f1,roc_auc
+accumulator_fault,Logistic Regression,0.9591,0.9433,0.9512,0.972,0.9615,0.983
+accumulator_fault,Decision Tree,0.9613,0.9592,0.955,0.9907,0.9725,0.9391
+accumulator_fault,Random Forest,0.9957,0.9955,0.9938,1.0,0.9969,0.9996
+accumulator_fault,Gradient Boosting,0.9969,0.9977,1.0,0.9969,0.9984,1.0
